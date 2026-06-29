@@ -1,0 +1,62 @@
+# =========================
+# Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Variables de entorno
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# Java / Spring Boot
+# =========================
+backend/target/
+backend/build/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.ear
+
+# =========================
+# Node / Angular
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+
+# =========================
+# IDEs / editores
+# =========================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# =========================
+# Archivos temporales
+# =========================
+*.swp
+*.swo
+*~
+
+# =========================
+# Docker / volúmenes locales
+# =========================
+mysql_data/
